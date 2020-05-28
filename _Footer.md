@@ -1,8 +1,19 @@
-# Docker
+# 위키
+## 사용법
+
+### Tacotron2
+
+```bash
+python synthesizer.py --load_path \
+logdir-tacotron2/moon+son+kss_2020-05-12_02-13-33 \
+--num_speakers 3 --speaker_id 2 \
+--text "여기에 텍스트 입력"
+```
+
+### Docker
 
 1. Docker 라이프 사이클
-
-    ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2ce2b1c2-e315-4c01-a7da-e521b2d2f942/.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200528%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200528T220239Z&X-Amz-Expires=86400&X-Amz-Signature=513eb88c8e147a161b843db220e00917afec47d5ba34ac1c5dc71c6b4b434586&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22.png%22)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2ce2b1c2-e315-4c01-a7da-e521b2d2f942/.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200528%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200528T220239Z&X-Amz-Expires=86400&X-Amz-Signature=513eb88c8e147a161b843db220e00917afec47d5ba34ac1c5dc71c6b4b434586&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22.png%22)
 
     컨테이너  : Docker 이미지의 인스턴스
 
